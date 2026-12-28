@@ -1,0 +1,62 @@
+{
+  "name": "dsh-minecraft-building-design",
+  "version": "1.0.0",
+  "description": "Minecraft building-design workflow for DeepSeek Harness: Litematica analysis, learning from past projections, reference/prompt-driven design, validation, previews, and customer-permission-aware research planning.",
+  "icon": "./icon.svg",
+  "author": "afish404",
+  "license": "MIT",
+  "homepage": "https://github.com/afish404/dsh-minecraft-building-design#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afish404/dsh-minecraft-building-design.git"
+  },
+  "bugs": {
+    "url": "https://github.com/afish404/dsh-minecraft-building-design/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "minecraft",
+    "litematica",
+    "building-design"
+  ],
+  "scripts": {
+    "test": "node tests/smoke.mjs"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./docs/*": "./docs/*",
+    "./skills/*": "./skills/*",
+    "./templates/*": "./templates/*",
+    "./scripts/*": "./scripts/*"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1",
+    "node": ">=20"
+  },
+  "files": [
+    "index.js",
+    "lib/**/*.js",
+    "scripts/*.py",
+    "skills/**/*.md",
+    "tests/**",
+    "docs/**",
+    "templates/**",
+    "locale/*.json",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md"
+  ]
+}

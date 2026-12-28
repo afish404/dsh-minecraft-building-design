@@ -1,0 +1,8 @@
+- insert:
+    - id: minecraft-building-design
+      name: 'dsh-minecraft-building-design'
+      config:
+        python: ''
+        clientJar: ''
+        knowledgeDir: ''
+        libraryDirs: []

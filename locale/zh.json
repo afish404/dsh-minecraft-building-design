@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Minecraft 建筑投影设计",
+    "description": "为 DeepSeek Harness 增加 Minecraft 建筑 Litematica 设计工作流：解析统计、结构校验、近似预览、从单个参考或本地投影库学习构造语言（保留历史、不修改源文件）、参考设计或提示词直接设计，以及按客户许可决定是否联网研究。插件注册技能 minecraft-building-design 和 7 个工具（mc_analyze、mc_validate、mc_render、mc_study、mc_learn_library、mc_research_plan、mc_scaffold）；在 Plugins 中启用后，直接在对话里描述建筑需求，或要求加载该技能即可，不需要单独的界面。当前范围仅建筑物；隧道、桥梁、大型结构只预留架构，脚手架会拒绝非建筑领域。\n\n新建筑建议先用 mc_scaffold 建立项目，再修改其 build.py；脚手架只有一个占位方块，不是成品。有参考时用 mc_learn_library 扫描本地库或 mc_study 生成样式卡；只学风格，不复制坐标、平面、屋顶或房间布局。渲染和官方资源校验需要你自己提供官方 Minecraft 客户端 jar（不随插件分发）；预览还需要带 numpy、Pillow 的 Python 3.9+。默认会自动尝试系统/DSH 自带的 Python，也可在插件行 config 的 python、clientJar、libraryDirs、knowledgeDir 字段或环境变量 MC_DESIGN_PYTHON、MC_CLIENT_JAR、MC_LIBRARY_DIRS、MC_DESIGN_KNOWLEDGE 配置。\n\n联网：mc_research_plan 只给出决策和查询并写可选记录，本身不访问网络。只有客户明确允许且研究有必要时，agent 才会使用 DSH 内置的 web_search/web_fetch；外部内容仅作设计原则参考，必须注明来源，不复制作品。禁止或未许可时不联网。知识/渲染/报告默认写入会话工作区的 .mcdesign 或新项目目录；它会读取你传入的 .litematic、参考目录和客户端 jar，运行本地 Python 子进程，其中渲染会加载 numpy/Pillow。\n\n关闭插件后，工具、技能和提示词段会移除；已生成的 .mcdesign 知识、报告和项目（含自包含 tools/ 副本）仍保留，项目仍可离线校验/渲染。限制：预览是软件近似图，不是游戏截图，实体/流体/部分特殊渲染会跳过并报告；校验不是完整 Java 注册表探针，也不等于实机试玩；样式归类和建筑建议有启发式成分，必须核对与如实说明。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
